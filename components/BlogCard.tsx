@@ -17,7 +17,7 @@ interface BlogCardProps {
 
 export default function BlogCard({ article, category }: BlogCardProps) {
   return (
-    <Link href={`/blog/${article.id}`} className="group block">
+    <Link href={`/blog/${article.slug}`} className="group block">
       <div className="relative rounded-xl overflow-hidden mb-3" style={{ aspectRatio: '4/3' }}>
         <Image
           src={article.coverImage}
